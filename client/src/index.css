@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* smooth transitions */
+* {
+  transition: background 0.2s ease, color 0.2s ease;
+}
+.input {
+  @apply w-full p-3 rounded-lg border border-gray-300 dark:border-gray-700 bg-gray-50 dark:bg-gray-800 text-black dark:text-white;
+}
+
+.btn-primary {
+  @apply bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700;
+}
+/* Global UI Enhancements */
+
+/* Smooth transitions for all elements */
+* {
+  transition: 0.2s ease-in-out;
+}
+
+/* Glow button */
+.btn-primary {
+  @apply bg-indigo-600 text-white px-4 py-2 rounded-lg font-semibold;
+  @apply hover:bg-indigo-700 hover:shadow-xl hover:shadow-indigo-500/30;
+}
+
+/* Input style */
+.input {
+  @apply w-full p-3 rounded-lg border bg-gray-50 dark:bg-gray-800 dark:border-gray-700;
+  @apply focus:ring-2 focus:ring-indigo-500 outline-none;
+}
+
+/* Soft card shadow */
+.card {
+  @apply bg-white dark:bg-gray-800 rounded-2xl p-4 shadow-md;
+  @apply hover:shadow-xl hover:scale-[1.02];
+}
